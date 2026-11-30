@@ -8,7 +8,7 @@ Personal homepage for Gengcong Yang. Plain HTML/CSS, no build step. Served autom
 - `index.html` — the page (About, Publications, Education, Awards)
 - `assets/style.css` — styling
 - `assets/CV.pdf` — resume, linked from the page
-- `assets/profile.jpg` — add your own headshot here (not included yet); the avatar box hides itself if missing
+- `assets/profile.jpg` — headshot, square crop shown beside the intro
 
 ## Notes
 
