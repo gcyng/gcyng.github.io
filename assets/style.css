@@ -108,21 +108,21 @@ a {
   margin: 0 0 16px;
 }
 
-.contact-line {
-  font-size: 0.95rem;
+.social-links {
+  display: flex;
+  gap: 18px;
+  margin-top: 18px;
+  font-size: 1.5rem;
 }
 
-.contact-line a {
+.social-links a {
+  color: var(--muted);
   text-decoration: none;
+  transition: color 0.15s ease;
 }
 
-.contact-line a:hover {
-  text-decoration: underline;
-}
-
-.contact-line .sep {
-  color: var(--rule);
-  margin: 0 8px;
+.social-links a:hover {
+  color: var(--link);
 }
 
 section {
